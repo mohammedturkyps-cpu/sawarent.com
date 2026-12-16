@@ -1,0 +1,22 @@
+# Sawa Rent Car — شركة سوى لتأجير السيارات
+
+> Car rental company in Ramallah and Al-Bireh, Palestine. Clean, air-conditioned cars for daily, weekly and monthly rental, with comprehensive insurance, fast WhatsApp booking, and delivery within Ramallah and Al-Bireh for rentals over 2 days. Prices start from 79 ILS/day (monthly packages); single-day rental from 150 ILS. Fuel is full-to-full.
+
+## Key facts
+- Address: Al-Bireh, Beit Al-Muhasri, beside Jawwal, Ramallah area, Palestine
+- WhatsApp booking: https://wa.me/970599930120
+- Phone: 0599930120 / 0597492182
+- Hours: Daily 08:00-20:00, Friday 10:00-18:00
+- Requirements: valid driving license (Palestinian or international), driver age 21+, ID or passport
+- Included: comprehensive insurance, taxes, WhatsApp support during working hours, roadside assistance
+- Map: https://maps.app.goo.gl/sRoVqhBdtq9Wj4XD8
+
+## Main pages
+- [Homepage (Arabic)](https://sawarent.com/): car rental in Ramallah and Al-Bireh from 79 ILS/day, booking form, price calculator
+- [Car rental in Ramallah](https://sawarent.com/ar/car-rental-ramallah.php)
+- [Car rental in Al-Bireh](https://sawarent.com/ar/car-rental-al-bireh.php)
+- [Daily car rental](https://sawarent.com/ar/daily-car-rental.php)
+- [Monthly car rental](https://sawarent.com/ar/monthly-car-rental.php)
+- [Rental prices](https://sawarent.com/ar/car-rental-prices.php)
+- [FAQ](https://sawarent.com/faq.php)
+- [English: Car rental in Ramallah](https://sawarent.com/en/car-rental-ramallah.php)

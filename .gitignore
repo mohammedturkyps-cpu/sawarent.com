@@ -1,0 +1,31 @@
+
+# --- added by publish-to-github.sh ---
+.env
+.env.*
+!.env.example
+/vendor/
+/node_modules/
+/storage/logs/
+/storage/framework/cache/
+/storage/framework/sessions/
+/storage/framework/views/
+/storage/app/public/
+/public/uploads/
+/uploads/
+/public/storage
+*.zip
+*.apk
+*.tgz
+*.tar.gz
+*.rar
+/.idea/
+/.vscode/
+/.phpunit.result.cache
+/.php-cs-fixer.cache
+Thumbs.db
+.DS_Store
+
+# Local secrets/logs
+/logs/
+/config/config.php
+
